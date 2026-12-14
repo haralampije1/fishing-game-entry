@@ -1,0 +1,8 @@
+{
+  "shots": [
+    { "name": "1-menu", "params": "?shot=menu&seed=12345", "description": "Main menu showing day, location, weather, money, level" },
+    { "name": "2-cast", "params": "?shot=cast&seed=12345", "description": "Casting with power meter at 73%" },
+    { "name": "3-wait", "params": "?shot=wait&seed=12345", "description": "Waiting for a bite with fish visible in water and fish finder active" },
+    { "name": "4-fight", "params": "?shot=fight&seed=12345", "description": "Fighting a Bass with tension meter at 72%" }
+  ]
+}
